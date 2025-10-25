@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+@layer base {
+  body {
+    @apply bg-gray-50 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .react-flow__node {
+    @apply transition-all duration-200 ease-in-out;
+  }
+
+  .react-flow__node:hover {
+    @apply transform scale-105;
+  }
+
+  .react-flow__node.selected {
+    @apply ring-2 ring-primary-500 ring-opacity-50;
+  }
+
+  .react-flow__handle {
+    @apply w-3 h-3 border-2 border-white bg-primary-500 transition-all duration-200;
+  }
+
+  .react-flow__handle:hover {
+    @apply bg-primary-600 scale-110;
+  }
+
+  .react-flow__handle-connecting {
+    @apply bg-primary-700;
+  }
+
+  .react-flow__edge-path {
+    @apply stroke-2;
+    stroke: #0ea5e9;
+  }
+
+  .react-flow__edge.selected .react-flow__edge-path {
+    stroke: #0369a1;
+  }
+
+  .react-flow__controls {
+    @apply bg-white shadow-lg border border-gray-200 rounded-lg;
+  }
+
+  .react-flow__controls-button {
+    @apply border-none bg-transparent hover:bg-gray-50 transition-colors duration-200;
+  }
+
+  .react-flow__minimap {
+    @apply bg-white border border-gray-200 rounded-lg shadow-lg;
+  }
+}
